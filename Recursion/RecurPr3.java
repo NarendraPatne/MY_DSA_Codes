@@ -151,9 +151,10 @@ public class RecurPr3 {
         System.out.println("========");
     }
     public static void main(String[] args) {
-        int x=4;
-        boolean [][]board=new boolean[x][x];
-        // System.out.println(nQueens(board,0));
-        nKnights(board, 0, 0, 5);
+        // int x=4;
+        // boolean [][]board=new boolean[x][x];
+        // // System.out.println(nQueens(board,0));
+        // nKnights(board, 0, 0, 5);
+        System.out.println('1''2');
     }
 }
